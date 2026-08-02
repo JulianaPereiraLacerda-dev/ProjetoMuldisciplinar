@@ -1,0 +1,10 @@
+{
+  "description": "An intelligent school management system offering dashboards, calendars, activity tracking, emotional check-ins, and communication tools for students, teachers, and coordinators.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
